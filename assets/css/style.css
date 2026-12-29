@@ -857,3 +857,12 @@ textarea:invalid + .invalid-feedback {
 .skills .resume-list li{font-size:16px;text-transform:none}
 @media (max-width:991px){.welcome-hero{padding-left:0}}
 @media (max-width:600px){.header-text h2{font-size:36px}}
+
+/* skills and certifications: cards with staggered reveal */
+#skills .resume-list,#certifications .resume-list{padding:0}
+#skills .resume-list li,#certifications .resume-list li{list-style:none;position:relative;background:#fff;border:1px solid #ececf4;border-radius:8px;padding:14px 16px 14px 42px;margin-bottom:12px;box-shadow:0 2px 10px rgba(31,44,108,.06);transition:opacity .5s ease,transform .5s ease,box-shadow .25s ease,border-color .25s ease}
+#skills .resume-list li:before,#certifications .resume-list li:before{content:"";position:absolute;left:18px;top:50%;width:9px;height:9px;margin-top:-5px;border-radius:50%;background:#d92cf9;box-shadow:0 0 0 4px rgba(217,44,249,.15)}
+#skills .resume-list li:hover,#certifications .resume-list li:hover{border-color:#d92cf9;box-shadow:0 6px 18px rgba(31,44,108,.14)}
+.reveal-ready li{opacity:0;transform:translateX(-24px)}
+#skills .reveal-ready li.shown,#certifications .reveal-ready li.shown{opacity:1;transform:none}
+#skills .reveal-ready li:not(.shown),#certifications .reveal-ready li:not(.shown){opacity:0;transform:translateX(-24px)}
