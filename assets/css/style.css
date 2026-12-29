@@ -850,3 +850,10 @@ textarea:invalid + .invalid-feedback {
     100%  {bottom:7px;}
 }
 /*========================Thank you=================
+/* resume lists */
+.resume-list{list-style:disc;padding-left:20px;text-align:left}
+.main-timeline ul.resume-list li,.resume-list li{list-style:disc;margin:0 0 8px;padding:0}
+.main-timeline ul.resume-list:before,.main-timeline ul.resume-list:after,.main-timeline .resume-list li:before,.main-timeline .resume-list li:after{display:none}
+.skills .resume-list li{font-size:16px;text-transform:none}
+@media (max-width:991px){.welcome-hero{padding-left:0}}
+@media (max-width:600px){.header-text h2{font-size:36px}}
